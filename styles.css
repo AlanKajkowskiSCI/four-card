@@ -1,0 +1,131 @@
+    .attribution { font-size: 0.6875rem; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    html {
+        font-family: poppins, sans-serif;
+        background-color: hsl(0, 0%, 98%);
+    }
+    #main_content {
+        width: 375px;
+        height: auto;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 2rem;
+    }
+
+    #header1{
+
+        font-size: 1.5rem;
+        font-weight: 200;
+        color: hsl(212, 6%, 44%);
+    }
+
+    #header2{
+        font-size: 1.5rem;
+        font-weight: 600;
+        color: hsl(234, 12%, 34%);
+        margin-bottom: 1rem;
+    }
+
+    #description{
+        width: 330px;
+        font-size: 1rem;
+        font-weight: 400;
+        color: hsl(234, 12%, 34%);
+        margin-bottom: 2rem;
+    }
+    h3{
+        text-align: left;
+        color: hsl(234, 12%, 34%);
+    }
+    p{
+        width: 300px;
+        font-weight: 200;
+    }
+    .card{
+        width: 330px;
+        height: 15rem;
+        background-color: hsl(0, 0%, 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        text-align: left;
+        padding: 2rem;
+        margin-top: 1.5rem;
+        margin-bottom: 0.5rem;
+        margin-left: 0.5rem;
+        margin-right: 0.5rem;
+        border-radius: 10px;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.1) ;
+    }
+
+    .card img{
+        width: 80px;
+        height: 80px;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+        align-self: flex-end;
+    }
+    #card1{
+        border-top: 4px solid hsl(180, 62%, 55%);
+    }
+    #card2{
+        border-top: 4px solid hsl(0, 78%, 62%);
+    }
+    #card3{
+        border-top: 4px solid hsl(34, 97%, 64%);
+    }
+    #card4{
+        border-top: 4px solid hsl(212, 86%, 64%)
+    }
+
+    @media (min-width: 900px) {
+        #main_content{
+            max-width: 1440px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: auto auto auto 1fr 1fr;
+            gap: 10px;
+            align-items: center;
+            justify-items: center;
+        }
+        .card{
+            width: 300px;
+        }
+        #header1{
+            grid-column: 1 / span 3; 
+            grid-row: 1;
+        } 
+
+        #header2{
+            grid-column: 1 / span 3; 
+            grid-row: 2;
+        }
+
+        #description {
+        grid-column: 1 / span 3; 
+        grid-row: 3;
+        }
+
+        #card1{
+            grid-column: 1;
+            grid-row: 4 / span 2;
+        }
+        #card2{
+            grid-column: 2;
+            grid-row: 4;
+        }
+        #card3{
+            grid-column: 2;
+            grid-row: 5;
+        }
+        #card4{
+            grid-column: 3;
+            grid-row: 4 / span 2;
+        }   
+    }
